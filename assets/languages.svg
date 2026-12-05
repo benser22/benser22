@@ -7,12 +7,12 @@
     <rect x="20" y="58" width="260" height="9" rx="4"/>
   </clipPath>
   <g clip-path="url(#bc)">
-    <rect x="20.00" y="58" width="97.35" height="9" fill="#3178C6"/>
-  <rect x="117.35" y="58" width="91.61" height="9" fill="#F1E05A"/>
-  <rect x="208.96" y="58" width="37.88" height="9" fill="#00ADD8"/>
-  <rect x="246.84" y="58" width="21.86" height="9" fill="#563D7C"/>
-  <rect x="268.70" y="58" width="10.35" height="9" fill="#E34F26"/>
-  <rect x="279.04" y="58" width="0.96" height="9" fill="#858585"/>
+    <rect x="20.00" y="58" width="80.86" height="9" fill="#3178C6"/>
+  <rect x="100.86" y="58" width="76.09" height="9" fill="#F1E05A"/>
+  <rect x="176.96" y="58" width="44.83" height="9" fill="#DEA584"/>
+  <rect x="221.79" y="58" width="31.46" height="9" fill="#00ADD8"/>
+  <rect x="253.25" y="58" width="18.15" height="9" fill="#563D7C"/>
+  <rect x="271.41" y="58" width="8.59" height="9" fill="#E34F26"/>
   </g>
   
   <circle cx="25" cy="101" r="5" fill="#3178C6"/>
@@ -20,35 +20,35 @@
         font-size="12" fill="#cdd9e5">TypeScript</text>
   <text x="280" y="106" text-anchor="end"
         font-family="'Segoe UI',Helvetica,Arial,sans-serif"
-        font-size="12" fill="#7d9db5">37.4%</text>
+        font-size="12" fill="#7d9db5">31.1%</text>
   <circle cx="25" cy="123" r="5" fill="#F1E05A"/>
   <text x="36" y="128" font-family="'Segoe UI',Helvetica,Arial,sans-serif"
         font-size="12" fill="#cdd9e5">JavaScript</text>
   <text x="280" y="128" text-anchor="end"
         font-family="'Segoe UI',Helvetica,Arial,sans-serif"
-        font-size="12" fill="#7d9db5">35.2%</text>
-  <circle cx="25" cy="145" r="5" fill="#00ADD8"/>
+        font-size="12" fill="#7d9db5">29.3%</text>
+  <circle cx="25" cy="145" r="5" fill="#DEA584"/>
   <text x="36" y="150" font-family="'Segoe UI',Helvetica,Arial,sans-serif"
-        font-size="12" fill="#cdd9e5">Go</text>
+        font-size="12" fill="#cdd9e5">Rust</text>
   <text x="280" y="150" text-anchor="end"
         font-family="'Segoe UI',Helvetica,Arial,sans-serif"
-        font-size="12" fill="#7d9db5">14.6%</text>
-  <circle cx="25" cy="167" r="5" fill="#563D7C"/>
+        font-size="12" fill="#7d9db5">17.2%</text>
+  <circle cx="25" cy="167" r="5" fill="#00ADD8"/>
   <text x="36" y="172" font-family="'Segoe UI',Helvetica,Arial,sans-serif"
-        font-size="12" fill="#cdd9e5">CSS</text>
+        font-size="12" fill="#cdd9e5">Go</text>
   <text x="280" y="172" text-anchor="end"
         font-family="'Segoe UI',Helvetica,Arial,sans-serif"
-        font-size="12" fill="#7d9db5">8.4%</text>
-  <circle cx="25" cy="189" r="5" fill="#E34F26"/>
+        font-size="12" fill="#7d9db5">12.1%</text>
+  <circle cx="25" cy="189" r="5" fill="#563D7C"/>
   <text x="36" y="194" font-family="'Segoe UI',Helvetica,Arial,sans-serif"
-        font-size="12" fill="#cdd9e5">HTML</text>
+        font-size="12" fill="#cdd9e5">CSS</text>
   <text x="280" y="194" text-anchor="end"
         font-family="'Segoe UI',Helvetica,Arial,sans-serif"
-        font-size="12" fill="#7d9db5">4.0%</text>
-  <circle cx="25" cy="211" r="5" fill="#858585"/>
+        font-size="12" fill="#7d9db5">7.0%</text>
+  <circle cx="25" cy="211" r="5" fill="#E34F26"/>
   <text x="36" y="216" font-family="'Segoe UI',Helvetica,Arial,sans-serif"
-        font-size="12" fill="#cdd9e5">Astro</text>
+        font-size="12" fill="#cdd9e5">HTML</text>
   <text x="280" y="216" text-anchor="end"
         font-family="'Segoe UI',Helvetica,Arial,sans-serif"
-        font-size="12" fill="#7d9db5">0.4%</text>
+        font-size="12" fill="#7d9db5">3.3%</text>
 </svg>

@@ -17,7 +17,7 @@
 
 <p align="center">
   📍 Tucumán, Argentina &nbsp;·&nbsp;
-  🌐 <a target="_blank" href="https://portfolio.22studios.xyz"><b>portfolio.22studios.xyz</b></a>
+  🌐 <a target="_blank" href="https://portfolio.22studios.site"><b>portfolio.22studios.site</b></a>
 </p>
 
 ---

@@ -6,32 +6,25 @@
         font-family="'Segoe UI',Helvetica,Arial,sans-serif"
         font-size="38" font-weight="700" fill="#4fc3f7">6,657</text>
   
-  <rect x="25" y="174" width="50" height="24" rx="4" fill="#4fc3f7" opacity="0.85"/>
-  <text x="50" y="168" text-anchor="middle"
-        font-family="'Segoe UI',Helvetica,Arial,sans-serif"
-        font-size="11" fill="#4fc3f7">750</text>
-  <text x="50" y="214" text-anchor="middle"
-        font-family="'Segoe UI',Helvetica,Arial,sans-serif"
-        font-size="11" fill="#7d9db5">2023</text>
-  <rect x="156" y="100" width="50" height="98" rx="4" fill="#4fc3f7" opacity="0.85"/>
-  <text x="181" y="94" text-anchor="middle"
+  <rect x="25" y="100" width="50" height="98" rx="4" fill="#4fc3f7" opacity="0.85"/>
+  <text x="50" y="94" text-anchor="middle"
         font-family="'Segoe UI',Helvetica,Arial,sans-serif"
         font-size="11" fill="#4fc3f7">3.1k</text>
-  <text x="181" y="214" text-anchor="middle"
+  <text x="50" y="214" text-anchor="middle"
         font-family="'Segoe UI',Helvetica,Arial,sans-serif"
         font-size="11" fill="#7d9db5">2024</text>
-  <rect x="287" y="142" width="50" height="56" rx="4" fill="#4fc3f7" opacity="0.85"/>
-  <text x="312" y="136" text-anchor="middle"
+  <rect x="222" y="142" width="50" height="56" rx="4" fill="#4fc3f7" opacity="0.85"/>
+  <text x="247" y="136" text-anchor="middle"
         font-family="'Segoe UI',Helvetica,Arial,sans-serif"
         font-size="11" fill="#4fc3f7">1.8k</text>
-  <text x="312" y="214" text-anchor="middle"
+  <text x="247" y="214" text-anchor="middle"
         font-family="'Segoe UI',Helvetica,Arial,sans-serif"
         font-size="11" fill="#7d9db5">2025</text>
-  <rect x="418" y="165" width="50" height="33" rx="4" fill="#4fc3f7" opacity="0.85"/>
-  <text x="443" y="159" text-anchor="middle"
+  <rect x="419" y="165" width="50" height="33" rx="4" fill="#4fc3f7" opacity="0.85"/>
+  <text x="444" y="159" text-anchor="middle"
         font-family="'Segoe UI',Helvetica,Arial,sans-serif"
         font-size="11" fill="#4fc3f7">1.1k</text>
-  <text x="443" y="214" text-anchor="middle"
+  <text x="444" y="214" text-anchor="middle"
         font-family="'Segoe UI',Helvetica,Arial,sans-serif"
         font-size="11" fill="#7d9db5">2026</text>
 </svg>
